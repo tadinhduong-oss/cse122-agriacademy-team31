@@ -4,8 +4,8 @@
 | Thành viên | Họ tên | MSSV | Vai trò nhóm |
 | --- | --- | --- | --- |
 | TV1 | Tạ Đình Dương | 2551261017 | Nhóm trưởng · Frontend & Demo |
-| TV2 | Trần Việt Bách | 2551260989 | Dữ liệu, kiểm thử & tài liệu |
-| TV3 | Đỗ Hùng Cường | 2551260996 | Chỉnh sửa giao diện & tối ưu |
+| TV2 | Trần Việt Bách | 2551260989 | Triển khai thu tập dữ liệu |
+| TV3 | Đỗ Hùng Cường | 2551260996 | Chỉnh sửa giao diện,kiểm thử & tối ưu |
 
 ## 2. Phân công theo hạng mục
 
