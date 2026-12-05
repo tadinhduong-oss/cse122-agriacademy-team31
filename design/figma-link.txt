@@ -1,23 +1,2 @@
 AgriAcademy — BTL-31 (CSE122)
 Thiết kế giao diện
-
-Nhóm chưa có file Figma. Bản thiết kế trực quan hiện tại là bộ ảnh chụp đủ 23 màn hình
-(đúng theo bảng kiểm kê docs/screen-list.md):
-
-https://github.com/tadinhduong-oss/cse122-agriacademy-team31/tree/main/assets/screens
-
-Website demo (bản chạy thật, dùng chung giao diện với ảnh chụp):
-https://agriacademy-btl31-ehdbq1dznyk.qoder.website
-
-Nội dung bộ ảnh (23 màn hình):
-- Trang chủ: index.png
-- Nhóm khách: visitor-course-overview, visitor-crop-library, visitor-season-guide
-- Nhóm sinh viên: student-dashboard, student-lesson-view, student-season-calendar,
-  student-crop-journal, student-pest-diagnose, student-exercise-do
-- Nhóm giảng viên: teacher-dashboard, teacher-lesson-manage, teacher-crop-manage,
-  teacher-exercise-build, teacher-grading
-- Nhóm quản trị: admin-dashboard, admin-user-management, admin-pest-management
-- Dùng chung: profile, settings, notifications
-- Trang lỗi: error-403, error-404
-
-Ghi chú: khi nhóm hoàn thiện bản Figma/Canva, thay liên kết phía trên bằng link thật.
