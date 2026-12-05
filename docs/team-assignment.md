@@ -1,9 +1,8 @@
 # Phân công nhóm — AgriAcademy (BTL-31)
 
-> **Lưu ý:** Điền họ tên và MSSV thật của các thành viên vào bảng dưới trước khi nộp. Phần phân công công việc có thể giữ nguyên hoặc điều chỉnh cho khớp thực tế.
-
 ## 1. Thành viên
 | Thành viên | Họ tên | MSSV | Vai trò nhóm |
+| --- | --- | --- | --- |
 | TV1 | Tạ Đình Dương | 2551261017 | Nhóm trưởng · Frontend & Demo |
 | TV2 | Trần Việt Bách | 2551260989 | Dữ liệu, kiểm thử & tài liệu |
 | TV3 | Đỗ Hùng Cường | 2551260996 | Chỉnh sửa giao diện & tối ưu |
@@ -11,21 +10,22 @@
 ## 2. Phân công theo hạng mục
 
 | STT | Hạng mục | Người phụ trách | Sản phẩm bàn giao |
+| --- | --- | --- | --- |
 | 1 | Kiến trúc chung, design system, app shell, phân quyền | TV1 | `css/style.css`, `css/responsive.css`, `js/main.js`, `index.html` |
-| 2 | Mock API, mô hình dữ liệu, seed | TV4 (hỗ trợ TV1) | `db.json`, `js/api.js`, `js/data/seed.js` |
+| 2 | Mock API, mô hình dữ liệu, seed | TV1 (hỗ trợ TV2) | `db.json`, `js/api.js`, `js/data/seed.js` |
 | 3 | Bộ chọn vai trò trải nghiệm (không dùng đăng nhập), trang lỗi | TV1 | `js/main.js` (role switcher), `pages/settings.html` (thẻ vai trò), `pages/403.html`, `pages/404.html` |
-| 4 | Nhóm trang khách | TV4 | 3 trang `visitor-*.html`, `js/modules/landing.js`, `js/modules/visitor.js` |
+| 4 | Nhóm trang khách | TV1 | 3 trang `visitor-*.html`, `js/modules/landing.js`, `js/modules/visitor.js` |
 | 5 | Bài giảng + Tổng quan sinh viên | TV2 | `student-dashboard.html`, `student-lesson-view.html`, `js/modules/dashboard.js`, `js/modules/lesson.js` |
 | 6 | **Lịch mùa vụ tương tác** | TV2 | `student-season-calendar.html`, `css/calendar.css`, `js/modules/season-calendar.js` |
 | 7 | **Nhật ký cây trồng** | TV3 | `student-crop-journal.html`, `js/modules/crop-journal.js` |
 | 8 | **Chẩn đoán sâu bệnh** | TV3 | `student-pest-diagnose.html`, `js/modules/pest-diagnose.js` |
-| 9 | **Bài tập có lời giải** | TV4 + TV2 | `student-exercise-do.html`, `js/modules/exercise.js` |
+| 9 | **Bài tập có lời giải** | TV1 + TV2 | `student-exercise-do.html`, `js/modules/exercise.js` |
 | 10 | Khu vực giảng viên (tổng quan, quản lý bài giảng/cây trồng/bài tập) | TV2 | 5 trang `teacher-*.html`, `js/modules/manage.js` |
 | 11 | Chấm bài | TV3 | `teacher-grading.html`, `js/modules/grading.js` |
 | 12 | Khu vực quản trị | TV1 | 3 trang `admin-*.html`, `js/modules/admin.js` |
-| 13 | Hồ sơ, cài đặt, thông báo | TV4 | `profile.html`, `settings.html`, `notifications.html`, `js/modules/account.js` |
-| 14 | Kiểm thử luồng, sửa lỗi, báo cáo | Cả nhóm (TV4 tổng hợp) | Checklist kiểm thử, `docs/ai-usage-report.md` |
-| 15 | Tài liệu, thuyết trình, bàn giao | TV1 + TV4 | `README.md`, `docs/project-proposal.md`, `docs/screen-list.md`, slide demo |
+| 13 | Hồ sơ, cài đặt, thông báo | TV1 | `profile.html`, `settings.html`, `notifications.html`, `js/modules/account.js` |
+| 14 | Kiểm thử luồng, sửa lỗi, báo cáo | Cả nhóm (TV2 tổng hợp) | Checklist kiểm thử, `docs/ai-usage-report.md` |
+| 15 | Tài liệu, thuyết trình, bàn giao | TV1 + TV2 | `README.md`, `docs/project-proposal.md`, `docs/screen-list.md`, slide demo |
 
 ## 3. Tiến độ theo mốc
 
@@ -36,10 +36,10 @@
 - [ ] Dựng nền: design system, `db.json` + seed, `api.js`, `main.js`, app shell.
 - [ ] Khung 3 trang khách + trang chủ.
 
-**Người chịu trách nhiệm chính:** TV1 (điều phối), TV4 (dữ liệu & tài liệu).
+**Người chịu trách nhiệm chính:** TV1 (điều phối), TV2 (dữ liệu & tài liệu).
 
 ### Mốc 2 — hạn 20/12/2026
-- [ ] Hoàn thiện **4 phương thức truyền đạt kiến thức** (TV2, TV3, TV4).
+- [ ] Hoàn thiện **4 phương thức truyền đạt kiến thức** (TV1, TV2, TV3).
 - [ ] Hoàn thiện toàn bộ trang sinh viên, giảng viên, quản trị.
 - [ ] Gắn phân quyền, trang 403/404.
 - [ ] Hồ sơ, cài đặt, thông báo.
@@ -52,7 +52,7 @@
 - [ ] `docs/ai-usage-report.md` + `README.md` + `design/figma-link.txt`.
 - [ ] Chuẩn bị slide và kịch bản demo 10 phút.
 
-**Người chịu trách nhiệm chính:** Cả nhóm, TV4 tổng hợp.
+**Người chịu trách nhiệm chính:** Cả nhóm, TV2 tổng hợp.
 
 ---
 
