@@ -3,20 +3,14 @@
 > **Lưu ý:** Điền họ tên và MSSV thật của các thành viên vào bảng dưới trước khi nộp. Phần phân công công việc có thể giữ nguyên hoặc điều chỉnh cho khớp thực tế.
 
 ## 1. Thành viên
-
 | Thành viên | Họ tên | MSSV | Vai trò nhóm |
-| --- | --- | --- | --- |
-| TV1 | `………………………` | `……………` | Nhóm trưởng · Frontend & điều phối |
-| TV2 | `………………………` | `……………` | Frontend · Lịch mùa vụ & bài giảng |
-| TV3 | `………………………` | `……………` | Frontend · Nhật ký & chẩn đoán sâu bệnh |
-| TV4 | `………………………` | `……………` | Dữ liệu, kiểm thử & tài liệu |
-
----
+| TV1 | Tạ Đình Dương | 2551261017 | Nhóm trưởng · Frontend & Demo |
+| TV2 | Trần Việt Bách | 2551260989 | Dữ liệu, kiểm thử & tài liệu |
+| TV3 | Đỗ Hùng Cường | 2551260996 | Chỉnh sửa giao diện & tối ưu |
 
 ## 2. Phân công theo hạng mục
 
 | STT | Hạng mục | Người phụ trách | Sản phẩm bàn giao |
-| --- | --- | --- | --- |
 | 1 | Kiến trúc chung, design system, app shell, phân quyền | TV1 | `css/style.css`, `css/responsive.css`, `js/main.js`, `index.html` |
 | 2 | Mock API, mô hình dữ liệu, seed | TV4 (hỗ trợ TV1) | `db.json`, `js/api.js`, `js/data/seed.js` |
 | 3 | Bộ chọn vai trò trải nghiệm (không dùng đăng nhập), trang lỗi | TV1 | `js/main.js` (role switcher), `pages/settings.html` (thẻ vai trò), `pages/403.html`, `pages/404.html` |
@@ -32,8 +26,6 @@
 | 13 | Hồ sơ, cài đặt, thông báo | TV4 | `profile.html`, `settings.html`, `notifications.html`, `js/modules/account.js` |
 | 14 | Kiểm thử luồng, sửa lỗi, báo cáo | Cả nhóm (TV4 tổng hợp) | Checklist kiểm thử, `docs/ai-usage-report.md` |
 | 15 | Tài liệu, thuyết trình, bàn giao | TV1 + TV4 | `README.md`, `docs/project-proposal.md`, `docs/screen-list.md`, slide demo |
-
----
 
 ## 3. Tiến độ theo mốc
 
@@ -73,7 +65,6 @@
 - **Kiểm tra trước khi gộp:** `node --check` mọi tệp JS, mở thử trang liên quan, không lỗi console.
 - **Họp nhóm:** mỗi tuần một buổi, ghi biên bản ngắn.
 
----
 
 ## 5. Quy trình bàn giao
 
